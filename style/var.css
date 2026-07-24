@@ -1,0 +1,42 @@
+:root{
+  /* Background */
+  --bg-primary:#08080b;
+  --bg-secondary:#151518;
+  --bg-card:#18181d;
+
+  /* Text */
+  --text-primary:#f4f4f6;
+  --text-secondary:#9d9da8;
+  --text-muted:#6d6d76;
+
+  /* Purple */
+  --primary-light:#C4B5FD;
+   --primary:#A78BFA;
+   --primary-dark:#7C3AED;
+    --btn-gradient:linear-gradient(
+        to right,
+        var(--primary-light) 0%,
+        var(--primary) 50%,
+        var(--primary-dark) 100%
+    );
+  --primary-light:#C4B5FD;
+
+  /* Border */
+  --border:#27272f;
+
+  /* Shadow */
+  --shadow:
+      0 10px 30px rgba(0,0,0,.35);
+
+  --glow:
+      0 0 60px rgba(124,58,237,.30);
+
+  /* Gradient */
+  --gradient-primary:
+  linear-gradient(
+      135deg,
+      #E9E4FF 0%,
+      #B794F6 45%,
+      #8B5CF6 100%
+  );
+}

@@ -39,4 +39,10 @@
       #B794F6 45%,
       #8B5CF6 100%
   );
+   --gradient2-primary: linear-gradient(
+        to right,
+        #FFFFFF ,
+        #D8C9FF ,
+        #8B5CF6 
+    );
 }

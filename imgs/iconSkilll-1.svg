@@ -1,0 +1,29 @@
+<svg width="50" height="50" viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#filter0_d_39_7)">
+<path d="M1 15C1 7.26801 7.26801 1 15 1H35C42.732 1 49 7.26801 49 15V35C49 42.732 42.732 49 35 49H15C7.26801 49 1 42.732 1 35V15Z" fill="url(#paint0_linear_39_7)" shape-rendering="crispEdges"/>
+<g clip-path="url(#clip0_39_7)">
+<path d="M25.6917 16.8168C25.4745 16.7178 25.2387 16.6665 25 16.6665C24.7614 16.6665 24.5255 16.7178 24.3083 16.8168L17.1667 20.0668C17.0188 20.132 16.8931 20.2388 16.8048 20.3742C16.7165 20.5096 16.6696 20.6677 16.6696 20.8293C16.6696 20.9909 16.7165 21.149 16.8048 21.2844C16.8931 21.4198 17.0188 21.5266 17.1667 21.5918L24.3167 24.8501C24.5338 24.9492 24.7697 25.0004 25.0083 25.0004C25.247 25.0004 25.4829 24.9492 25.7 24.8501L32.85 21.6001C32.9979 21.5349 33.1236 21.4281 33.2119 21.2928C33.3001 21.1574 33.3471 20.9992 33.3471 20.8376C33.3471 20.676 33.3001 20.5179 33.2119 20.3825C33.1236 20.2471 32.9979 20.1403 32.85 20.0751L25.6917 16.8168Z" stroke="#C084FC" stroke-width="1.66667" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M16.6666 25C16.6662 25.1594 16.7116 25.3155 16.7972 25.45C16.8829 25.5844 17.0053 25.6914 17.15 25.7583L24.3166 29.0167C24.5326 29.1145 24.767 29.1651 25.0041 29.1651C25.2412 29.1651 25.4756 29.1145 25.6916 29.0167L32.8416 25.7667C32.9891 25.7004 33.1142 25.5926 33.2015 25.4564C33.2888 25.3203 33.3346 25.1617 33.3333 25" stroke="#C084FC" stroke-width="1.66667" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M16.6666 29.1665C16.6662 29.3259 16.7116 29.4821 16.7972 29.6165C16.8829 29.7509 17.0053 29.8579 17.15 29.9248L24.3166 33.1832C24.5326 33.281 24.767 33.3316 25.0041 33.3316C25.2412 33.3316 25.4756 33.281 25.6916 33.1832L32.8416 29.9332C32.9891 29.8669 33.1142 29.7591 33.2015 29.6229C33.2888 29.4868 33.3346 29.3282 33.3333 29.1665" stroke="#C084FC" stroke-width="1.66667" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+<defs>
+<filter id="filter0_d_39_7" x="0" y="0" width="50" height="50" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feMorphology radius="1" operator="dilate" in="SourceAlpha" result="effect1_dropShadow_39_7"/>
+<feOffset/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.1 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_39_7"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_39_7" result="shape"/>
+</filter>
+<linearGradient id="paint0_linear_39_7" x1="1" y1="1" x2="49" y2="49" gradientUnits="userSpaceOnUse">
+<stop stop-color="#8B5CF6" stop-opacity="0.2"/>
+<stop offset="1" stop-color="#6366F1" stop-opacity="0.1"/>
+</linearGradient>
+<clipPath id="clip0_39_7">
+<rect width="20" height="20" fill="white" transform="translate(15 15)"/>
+</clipPath>
+</defs>
+</svg>

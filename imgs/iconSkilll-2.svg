@@ -1,0 +1,26 @@
+<svg width="50" height="50" viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#filter0_d_39_19)">
+<path d="M1 15C1 7.26801 7.26801 1 15 1H35C42.732 1 49 7.26801 49 15V35C49 42.732 42.732 49 35 49H15C7.26801 49 1 42.732 1 35V15Z" fill="url(#paint0_linear_39_19)" shape-rendering="crispEdges"/>
+<path d="M26.6667 18.4165L25 19.9998" stroke="#C084FC" stroke-width="1.66667" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M19.25 21.6667L16.8334 21" stroke="#C084FC" stroke-width="1.66667" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M20 25L18.4166 26.6667" stroke="#C084FC" stroke-width="1.66667" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M21 16.8335L21.6667 19.2502" stroke="#C084FC" stroke-width="1.66667" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M22.5308 23.0752C22.4985 22.9991 22.4896 22.915 22.5054 22.8339C22.5212 22.7527 22.5609 22.6781 22.6194 22.6196C22.6778 22.5611 22.7524 22.5214 22.8336 22.5057C22.9148 22.4899 22.9988 22.4987 23.075 22.531L32.2416 26.281C32.3232 26.3145 32.3921 26.373 32.4383 26.4481C32.4845 26.5232 32.5057 26.611 32.4989 26.6989C32.492 26.7868 32.4575 26.8703 32.4002 26.9373C32.3428 27.0043 32.2657 27.0515 32.18 27.0719L28.5558 27.9394C28.4062 27.9751 28.2694 28.0516 28.1605 28.1603C28.0517 28.2689 27.9751 28.4056 27.9391 28.5552L27.0725 32.1802C27.0523 32.2663 27.0052 32.3437 26.9381 32.4013C26.871 32.4588 26.7873 32.4936 26.6992 32.5004C26.611 32.5073 26.523 32.4859 26.4478 32.4395C26.3726 32.393 26.3141 32.3238 26.2808 32.2419L22.5308 23.0752Z" stroke="#C084FC" stroke-width="1.66667" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<defs>
+<filter id="filter0_d_39_19" x="0" y="0" width="50" height="50" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feMorphology radius="1" operator="dilate" in="SourceAlpha" result="effect1_dropShadow_39_19"/>
+<feOffset/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.1 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_39_19"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_39_19" result="shape"/>
+</filter>
+<linearGradient id="paint0_linear_39_19" x1="1" y1="1" x2="49" y2="49" gradientUnits="userSpaceOnUse">
+<stop stop-color="#8B5CF6" stop-opacity="0.2"/>
+<stop offset="1" stop-color="#6366F1" stop-opacity="0.1"/>
+</linearGradient>
+</defs>
+</svg>

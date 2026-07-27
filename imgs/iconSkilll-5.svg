@@ -1,0 +1,23 @@
+<svg width="50" height="50" viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#filter0_d_39_67)">
+<path d="M1 15C1 7.26801 7.26801 1 15 1H35C42.732 1 49 7.26801 49 15V35C49 42.732 42.732 49 35 49H15C7.26801 49 1 42.732 1 35V15Z" fill="url(#paint0_linear_39_67)" shape-rendering="crispEdges"/>
+<path d="M25 26.6668L28.3333 23.3335" stroke="#C084FC" stroke-width="1.66667" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M17.7834 30.8334C17.0519 29.5666 16.6668 28.1295 16.6667 26.6667C16.6667 25.2038 17.0517 23.7667 17.7831 22.4999C18.5145 21.233 19.5665 20.181 20.8333 19.4495C22.1002 18.7181 23.5372 18.333 25.0001 18.333C26.4629 18.333 27.9 18.7181 29.1668 19.4495C30.4337 20.181 31.4857 21.233 32.2171 22.4999C32.9485 23.7667 33.3335 25.2038 33.3334 26.6667C33.3334 28.1295 32.9482 29.5666 32.2167 30.8334" stroke="#C084FC" stroke-width="1.66667" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<defs>
+<filter id="filter0_d_39_67" x="0" y="0" width="50" height="50" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feMorphology radius="1" operator="dilate" in="SourceAlpha" result="effect1_dropShadow_39_67"/>
+<feOffset/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.1 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_39_67"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_39_67" result="shape"/>
+</filter>
+<linearGradient id="paint0_linear_39_67" x1="1" y1="1" x2="49" y2="49" gradientUnits="userSpaceOnUse">
+<stop stop-color="#8B5CF6" stop-opacity="0.2"/>
+<stop offset="1" stop-color="#6366F1" stop-opacity="0.1"/>
+</linearGradient>
+</defs>
+</svg>

@@ -162,6 +162,9 @@ h1{
     cursor:pointer;
     transition: 1s;
 }
+.btn-primary a{
+    color:#fff;
+}
 
 .btn-outline{
     background: transparent;
@@ -173,6 +176,9 @@ h1{
     transition: 1s;
 }
 
+.btn-outline a{
+     color: var(--text-primary);
+}
 .btn-primary:hover{
     transform: translateY(-3px);
     transform: scale(1.05);
@@ -225,7 +231,7 @@ h1{
 
 .about-content{
     display:grid;
-    grid-template-columns:380px 1fr;
+    grid-template-columns:minmax(280px,380px) 1fr;
     gap:70px;
     align-items:center;
 }
@@ -578,6 +584,47 @@ h2{
     margin-bottom:20px;
 }
 
+.project-btn{
+    display: flex;
+    justify-content: center;
+    margin-top: 60px;
+}
+
+.btn-show{
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+
+    padding: 14px 32px;
+
+    border-radius: 50px;
+
+    text-decoration: none;
+
+    color: #fff;
+
+    background: var(--btn-gradient);
+
+    font-weight: 600;
+
+    transition: .3s ease;
+
+    box-shadow: var(--glow);
+}
+
+.btn-show i{
+    transition: .3s;
+}
+
+.btn-show:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 12px 35px rgba(139,92,246,.35);
+}
+
+.btn-show:hover i{
+    transform: translateX(6px);
+}
+
 /* CONTACT */
 
 .contact{
@@ -757,7 +804,29 @@ h2{
         max-width: 320px;
         width: 100%;
     }
+    .about-content{
 
+    grid-template-columns:1fr;
+    text-align:center;
+    gap:40px;
+}
+
+.about-image{
+    display:flex;
+    justify-content:center;
+}
+
+.about-image img{
+    width:320px;
+    max-width:100%;
+}
+
+.about-info p{
+    margin-inline:auto;
+}
+.about-details{
+    grid-template-columns:repeat(2,1fr);
+}
 }
 
 @media(max-width:768px){
@@ -819,5 +888,19 @@ h2{
 
 .footer-logo p{
     max-width:100%;
+}
+}
+
+@media (max-width:576px){
+.about{
+    width:95%;
+}
+
+.about-details{
+    grid-template-columns:1fr;
+}
+
+.about-image img{
+    width:250px;
 }
 }

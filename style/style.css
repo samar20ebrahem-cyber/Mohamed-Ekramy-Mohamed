@@ -594,21 +594,13 @@ h2{
     display: inline-flex;
     align-items: center;
     gap: 10px;
-
     padding: 14px 32px;
-
     border-radius: 50px;
-
     text-decoration: none;
-
     color: #fff;
-
     background: var(--btn-gradient);
-
     font-weight: 600;
-
     transition: .3s ease;
-
     box-shadow: var(--glow);
 }
 
@@ -619,13 +611,14 @@ h2{
 .btn-show:hover{
     transform: translateY(-5px);
     box-shadow: 0 12px 35px rgba(139,92,246,.35);
+    color: #504d4d;
 }
 
 .btn-show:hover i{
     transform: translateX(6px);
 }
 
-/* CONTACT */
+/* ######################### CONTACT #############################*/
 
 .contact{
     width:min(90%,1200px);

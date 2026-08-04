@@ -58,19 +58,24 @@ a:hover{
 }
 
 
-header button{
+header button {
     padding: 10px 20px;
     border-radius: 15px;
     border: none;
-    background:var(--primary);
-    color:#fff;
     cursor:pointer;
     box-shadow:var(--shadow);
+      background:var(--primary);
+}
+header button a{
+    color:#fff;
 }
 
 header button:hover{
     background:var(--btn-gradient);
     box-shadow:var(--glow);
+}
+header button:hover a{
+    color:#000;
 }
 
 .menu-btn{
@@ -307,7 +312,7 @@ h1{
     font-size: 16px;
 }
 
-.lean{
+.line{
     width: 50px;
     height: 1px;
     background:#5f5f67;
